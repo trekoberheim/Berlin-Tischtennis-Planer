@@ -1,47 +1,95 @@
-# BeTTV Tischtennis-Planer & Analyse
+# TT-Hub Berlin
 
-Inoffizielle, kostenlose Android-App (Python / Flet) für den Spielbetrieb im Berliner Tisch-Tennis Verband (BeTTV / TischtennisLive). Entwickelt für Spielerinnen, Spieler und Mannschaftsführer zur schnellen Spiel-, Aufstellungs- und Saisonplanung – komplett ohne eigenen Server oder Tracking.
+Der **TT-Hub Berlin** ist eine kostenlose App für Android und Windows, die speziell für den Berliner Tischtennis-Spielbetrieb entwickelt wurde. Sie vereint Spielpläne, Aufstellungs- und Wahrscheinlichkeitsrechner, Saison-Simulationen, Turniersuche, Spielverlegungen sowie Spielerprofile mit LPZ- und TTR-Verlauf an einem Ort – inklusive integriertem Spielbericht-Scanner, mit dem sich ausgefüllte Spielberichtsbögen per Kamera erfassen und direkt in das offizielle Meldeformular übertragen lassen. Alles im Dark Mode und ohne Werbung.
 
-## Funktionen
+## Hauptfunktionen im Überblick
 
-### Persönlicher Hub & Spielkalender
-- **Automatische Einrichtung:** Sucht deinen Spielernamen und aktiviert automatisch alle Mannschaften, in denen du Teil der Standardaufstellung bist (bis zu 4 aktive Teams).
-- **Alles auf einen Blick:** Aktuelle LivePZ, Tabellenplätze, nächstes anstehendes Spiel sowie Favoriten-Listen für gefolgte Teams und Spieler.
-- **Kombinierter Spielkalender:** Monatskalender und Spielliste für einzelne oder alle aktiven Teams mit direkter Sieg-/Gleichstand/Niederlage-Markierung.
-- **Offline-Zwischenspeicher:** Speichert die zuletzt geladenen Hub-Daten und Hallenadressen lokal für Sporthallen ohne Empfang.
+### 1. Persönlicher Hub & Kalender
 
-### Spiel-Rechner & Aufstellungsvergleich
-- **Exakte Bundessystem-Quoten:** Berechnet Sieg-, Gleichstands- und Niederlage-Wahrscheinlichkeiten sowie alle 10 Einzel- und Doppel-Quoten.
-- **Flexible Aufstellungsplanung:** Drag-and-Drop-Aufstellungen, Import von Ersatzspielern aus tieferen Mannschaften und freie Doppel-Auswahl (mit automatischer Erkennung häufiger Paarungen).
-- **Einzel-LPZ-Chancen:** Zeigt mögliche LPZ-Änderungen pro Einzel sowie für 2:0, 1:1 und 0:2 – inklusive automatischer Erkennung erhöhter K-Faktoren (z. B. Jugend/Neulinge/Pause) und Head-to-Head-Hinweis.
-- **Aufstellungsvergleich:** Vergleicht zwei Aufstellungen direkt nebeneinander inkl. Auswirkung auf das Spiel und den restlichen Saisonverlauf.
-- **Spielwichtigkeit:** Zeigt anhand von 10.000 Simulationen, wie stark Sieg oder Niederlage die Chancen auf Top 2, Abstieg und Endplatzierung beeinflussen.
+* **Alle Mannschaften im Blick:** Zeigt anstehende Liga-Punktspiele und Pokalspiele für eine oder mehrere Mannschaften kombiniert an.
 
-### Team-Übersicht & Saison-Analyse
-- **10.000 Monte-Carlo-Simulationen:** Platzierungswahrscheinlichkeiten als Hybrid-Prognose (Ist-Stand + Restspielplan) oder rein nach LPZ.
-- **Saison-Aufstellungsvergleich:** Vergleicht zwei Standardaufstellungen für den gesamten Rest der Saison.
-- **Team-Statistik & LPZ-Check:** Zeigt Über-/Unterperformance gegenüber der LPZ-Stärke, Heim-/Auswärtsstärke, OPK/UPK/Doppel-Bilanzen, Serien, Top-Einzel und Top-Doppel.
+* **Kalender- & Listenansicht:** Vereint Punktspiele, Pokalrunden und vorgemerkte Turniere in einer gemeinsamen Übersicht – inklusive Offline-Cache für die wichtigsten Daten.
 
-### Spielbericht-Analyse (vergangene Spiele)
-- Vergleicht Vorab-Erwartung mit dem tatsächlichen Ergebnis, ermittelt Spieler des Spiels (MVP) und größte Überraschung und bewertet die rückwirkende Saison-Auswirkung.
+* **Folgen-Funktion:** Interessante Spielerinnen, Spieler oder andere Mannschaften lassen sich für den schnellen Zugriff merken.
 
-### Spielverlegungs-Assistent
-- Prüft echte Vereins-Hallenpläne (inkl. Werktags-Kapazitäten), Spielpläne beider Teams, Hin-/Rückrundengrenzen, Sperre der letzten Spielwoche, 3-Tage-Staffelleiter-Frist und Stammspieler-Konflikte höherer Mannschaften.
-- Unterstützt Heimrechtstausch, Wochentags-Filter, manuelle Hallensperren sowie 1-Tap-WhatsApp/SMS-Vorlagen für einen oder mehrere ausgewählte Ausweichtermine.
+### 2. Spiel melden (Kamera-Scan & Vorbefüllung)
 
-### Spielerprofile & Suche
-- Findet aktive und inaktive BeTTV-Spieler.
-- Interaktives, zoombares LivePZ-Verlaufsdiagramm, Form (Sieg% letzte 10 Spiele), Serien, aktueller Liga-Vergleich, Stärken/Schwächen nach LPZ-Differenz, direktes Head-to-Head gegen dich und Schnellzugriff auf aktive Teams.
+* **Spielbericht abfotografieren:** Erkennt die eingetragenen Satzergebnisse auf dem Spielberichtsbogen per Kamera oder Galerie-Bild (wahlweise über eine lokale Texterkennung oder über einen eigenen Gemini-API-Key).
 
-### Spieltags-Tools
-- **1-Tap Google Maps Navigation** und separates Kopieren der Hallenadresse.
-- **WhatsApp-Spielinfo** als fertig formatierte Nachricht für die Mannschaftsgruppe.
-- **Screenshot-Modus:** Button-freie Ansichten für Rechner, Aufstellungsvergleich, Team-Übersicht, Spielbericht und Profil zum schnellen Teilen.
-- **Integrierte Update-Prüfung:** Benachrichtigt automatisch über neue Versionen in den GitHub Releases.
+* **Datenschutz beim Scan:** Über ein Zuschneide-Werkzeug wird ausschließlich das Ergebnisfeld verarbeitet – Namen und Unterschriften bleiben außen vor.
 
-## Installation (Android)
-1. Lade unter **Releases** die aktuelle `.apk`-Datei herunter.
-2. Öffne die Datei auf deinem Android-Gerät und erlaube ggf. die Installation aus dieser Quelle.
+* **Plausibilitätsprüfung & Übertragung:** Prüft die Ergebnisse mathematisch auf Stimmigkeit und überträgt die bestätigten Aufstellungen und Sätze direkt in das offizielle Meldeformular. *Wichtig: Die App sendet niemals selbstständig offizielle Formulare ab – die finale Bestätigung erfolgt immer manuell durch dich.*
 
-## Datenschutz & Hinweis
-Die App ruft öffentlich zugängliche Spielbetriebsdaten direkt von `bettv.tischtennislive.de` ab und speichert Einstellungen ausschließlich lokal auf dem Gerät. Es existiert kein eigener Server und kein Tracking. Alle Berechnungen und Verlegungshinweise sind unverbindliche Hilfsmittel – verbindlich ist allein die BeTTV-Wettspielordnung.
+### 3. Spielrechner & Aufstellungsplanung
+
+* **Liga- & Pokalspiele:** Berechnet auf Basis der aktuellen LPZ-Werte realistische Gewinnwahrscheinlichkeiten für Einzel, Doppel und das Gesamtergebnis sowie die zu erwartenden LPZ-Veränderungen.
+
+* **Flexible Aufstellung:** Spieler lassen sich per Drag-and-Drop in die Aufstellung ziehen, Ersatzspieler aus unteren Mannschaften importieren und verschiedene Aufstellungsvarianten direkt miteinander vergleichen.
+
+* **Spielrückblick:** Vergleicht bei bereits gespielten Partien das tatsächliche Ergebnis aus dem Spielbericht mit der vorherigen Prognose und zeigt die Auswirkungen auf die Saison.
+
+* **Teilen:** Ergebnisse, Prognosen und Übersichten lassen sich als aufbereitete Screenshots oder Text direkt teilen (z. B. für die Mannschaftsgruppe).
+
+### 4. Mannschaftsübersicht & Saison-Simulation
+
+* **Tabellen & Prognosen:** Zeigt die aktuelle Tabelle und simuliert per Monte-Carlo-Verfahren den weiteren Saisonverlauf (inklusive Aufstiegs-, Abstiegs- und Relegationschancen).
+
+* **Wichtigkeit einzelner Spiele:** Zeigt an, welche Partien den größten Einfluss auf die Endplatzierung haben und wie sich verschiedene Stammaufstellungen über die Saison auswirken.
+
+* **Leistungsvergleich:** Übersicht zur tatsächlichen Leistung im Vergleich zum LPZ-Wert sowie weitere Team-Statistiken.
+
+### 5. Spiel verlegen (mit Hallenzeiten & Konfliktprüfung)
+
+* **Terminfindung leicht gemacht:** Prüft mögliche Ausweichtermine automatisch auf Hallenkapazitäten, hinterlegte Sperrtermine, Spielerkonflikte (z. B. Einsätze in höheren Mannschaften) sowie die Fristen von Hin-/Rückrunde oder Pokalrunden.
+
+* **Direkte Kommunikation:** Erstellt fertige Terminvorschläge für WhatsApp oder SMS und bietet bei hinterlegtem Login direkten Zugriff auf die Kontaktdaten der gegnerischen Mannschaftsführer.
+
+* **Vorausfüllen im Portal:** Öffnet das offizielle Verlegungsformular direkt in der App und füllt Datum, Uhrzeit und Heimrecht vorab aus (ebenfalls ohne automatisches Absenden).
+
+### 6. Turniersuche (Berlin, Brandenburg & Niedersachsen)
+
+* **Zentrale Suche & Anmeldung:** Durchsucht Turniere aus dem Berliner Turnierplaner sowie click-TT (TTVB und TTVN) mit Filtern nach Zeitraum, Verband, Turnierart und Spielklasse – inklusive direkter Links zur Anmeldung.
+
+* **Spielstärke-Abgleich (LPZ-Einstufung):** Wertet Ausschreibungen (inklusive PDF-Dokumenten) sowie die aktuellen Teilnehmerlisten aus und zeigt dir an, für welche Konkurrenzen du spielberechtigt bist und wie viele Spielerinnen und Spieler auf einem ähnlichen LPZ-Niveau gemeldet sind.
+
+* **Automatische Teilnehmerprüfung & Kalender:** Prüft automatisch, ob du bereits auf der Teilnehmerliste stehst, und ermöglicht es, Turniere direkt in deinen App-Kalender aufzunehmen.
+
+* **Teilnehmerlisten & Auswertung:** Integrierte Ansicht der gemeldeten Teilnehmenden sowie eine nachträgliche Turnierauswertung.
+
+### 7. Spielerprofile, TTR-Verlauf & Highlights
+
+* **LPZ- & TTR-Historie:** Stellt die Entwicklung der eigenen Spielstärke grafisch dar. Mit optionalem myTischtennis-Login kann zusätzlich die offizielle TTR-Historie abgerufen werden.
+
+* **Highlights & Einblicke:** Head-to-Head-Bilanzen (H2H), Ligastatistiken, Einsatzübersichten und verschiedene Highlights rund um den eigenen Spielverlauf.
+
+## Verfügbarkeit & Installation
+
+Die App ist kostenlos und läuft unter **Android** sowie auf dem **PC (Windows)**.
+
+### Android (APK)
+
+1. Lade die aktuelle `.apk`-Datei aus dem Bereich [**Releases**](../../releases) herunter.
+
+2. Öffne die Datei auf deinem Smartphone und erlaube ggf. die Installation aus unbekannten Quellen.
+
+3. Die App benachrichtigt dich auf Wunsch automatisch, sobald eine neue Version verfügbar ist.
+
+### Windows (PC)
+
+1. Lade das aktuelle Windows-`.zip`-Archiv aus dem Bereich [**Releases**](../../releases) herunter.
+
+2. Entpacke den gesamten Ordner an einen beliebigen Ort auf deinem PC.
+
+3. Starte die enthaltene `.exe`-Datei (die mitgelieferten `.dll`-Dateien müssen im selben Ordner bleiben).
+
+## Datenschutz & Sicherheit
+
+* **Keine fremden Server:** Alle Daten werden direkt zwischen deinem Gerät und den jeweiligen Quellen (tischtennislive.de, click-TT, myTischtennis) abgerufen. Es gibt kein Tracking und keine zentralen Nutzerkonten.
+
+* **Lokale Speicherung:** Zugangsdaten sowie ein optionaler Gemini-API-Key werden ausschließlich lokal und verschlüsselt auf deinem Gerät gespeichert (Android Keystore bzw. Windows DPAPI).
+
+* **Volle Kontrolle bei offiziellen Aktionen:** Weder Spielverlegungen noch Spielmeldungen werden automatisch abgeschickt. Die App unterstützt nur beim Ausfüllen – das Absenden liegt immer bei dir.
+
+## Hinweis
+
+Dies ist ein unabhängiges, nicht-kommerzielles Community-Projekt für Spielerinnen und Spieler im Berliner Tischtennis. Es besteht keine offizielle Verbindung zum Berliner Tisch-Tennis Verband (BeTTV), zu tischtennislive.de, click-TT oder myTischtennis.de.
